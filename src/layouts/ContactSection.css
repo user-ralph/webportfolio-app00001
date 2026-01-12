@@ -1,0 +1,134 @@
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 3rem;
+  padding: 4rem 2rem;
+  flex-wrap: wrap;
+  min-height: 600px; /* ensures nice vertical space */
+}
+
+/* Left square element */
+.contact-left-square {
+  flex: 1;
+  min-width: 550px;
+  min-height: 550px;
+  background-color: #3c4c4b;
+  color: #d7e5e1;
+  border-radius: 42px;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-headline {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.contact-subtext {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* Right side form */
+.contact-right {
+  flex: 1.1;              /* reduced from 1.2 → makes it ~10% smaller */
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  transform: scale(0.85);  /* scales form down by 10% */
+  transform-origin: top left; /* ensures it shrinks inward neatly */
+}
+
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #3c4c4b;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Inputs */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #3c4c4b;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.75rem 1rem;
+  border: 2px solid #3c4c4b;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  background: transparent;
+}
+
+/* Radio buttons - horizontal, stretched */
+.radio-group {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  flex-wrap: nowrap;    /* prevent wrapping */
+}
+
+.radio-group label {
+  font-weight: 500;
+  color: #3c4c4b;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;  /* keep text in one line */
+}
+
+/* CTA button */
+.submit-btn {
+  padding: 0.9rem 1.5rem;
+  background-color: #3c4c4b;
+  color: #d7e5e1;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.submit-btn:hover {
+  background-color: #2b3736;
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-left-square {
+    width: 100%;
+    aspect-ratio: unset;  /* allow resizing on small screens */
+    height: 300px;
+  }
+
+  .contact-headline {
+    font-size: 2.2rem;
+  }
+}

@@ -1,0 +1,77 @@
+.contact-button-dark {
+  background-color: #2F3D40;
+  color: #ffffff;
+  padding: 0.75rem 1.6rem;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  overflow: hidden;
+  min-width: 200px;
+  width: 100%;
+  max-width: 260px;
+
+}
+
+.contact-button-dark__content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.contact-button-dark__icon {
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.contact-button-dark__chevron-left,
+.contact-button-dark__chevron-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Hide left icon initially */
+.contact-button-dark__chevron-left .contact-button-dark__icon {
+  opacity: 0;
+  transform: translateX(-0.5rem);
+}
+
+/* Show right icon initially */
+.contact-button-dark__chevron-right .contact-button-dark__icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.contact-button-dark__text {
+  transition: transform 0.3s ease;
+}
+
+/* Hover effects */
+.contact-button-dark:hover .contact-button-dark__chevron-left .contact-button-dark__icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.contact-button-dark:hover .contact-button-dark__chevron-right .contact-button-dark__icon {
+  opacity: 0;
+  transform: translateX(0.5rem);
+}
+
+.contact-button-dark:hover .contact-button-dark__text {
+  transform: translateX(0.3rem);
+}
+
+.contact-button-dark:hover {
+  background-color: #2F3D40;
+  transform: none;
+}

@@ -1,0 +1,70 @@
+/*
+  Define DM Sans font from local files using @font-face.
+  The paths are relative to the location of this index.css file.
+*/
+@font-face {
+  font-family: 'DM Sans';
+  src: url('./assets/DM_Sans/DMSans-VariableFont_Opsz,wght.ttf') format('truetype');
+  font-weight: 100 1000; /* Define the range of weights for the variable font */
+  font-style: normal;
+  font-display: swap; /* Tells the browser how to handle the font while it is loading */
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('./assets/DM_Sans/DMSans-Italic-VariableFont_Opsz,wght.ttf') format('truetype');
+  font-weight: 100 1000;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Root/global styles */
+:root {
+  --font-primary: 'DM Sans', sans-serif;
+  --bg-color: #D3E4DF;
+  --text-color: #1a1a1a;
+  --accent-color: #2E8B57; /* Example corporate accent */
+  --border-radius: 8px;
+}
+
+/* Reset some default styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  background-color: var(--bg-color);
+  font-family: var(--font-primary);
+  font-display: swap;
+  color: var(--text-color);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links */
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+/* Inputs and textareas */
+input, textarea, select {
+  font-family: var(--font-primary);
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Utility class for DM Sans - optional */
+.dm-sans-font {
+  font-family: 'DM Sans', sans-serif;
+  font-style: normal;
+}
